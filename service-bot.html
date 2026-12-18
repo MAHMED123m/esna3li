@@ -2,20 +2,21 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://mahmed123m.github.io/esna3li https://generativelanguage.googleapis.com; font-src 'self' data:; frame-ancestors 'none'; base-uri 'self'; form-action 'self'">
 <script>document.documentElement.classList.add("js");</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>إنشاء بوت تليجرام من وصف فكرتك — اصنعلي</title>
-<meta name="description" content="بوت تليجرام جاهز للتشغيل من وصف فكرتك، مع لوحة تحكم وطريقة تشغيل واضحة. ضمن اشتراك اصنعلي.">
+<title>برمجة أداة من وصف فكرتك — اصنعلي</title>
+<meta name="description" content="أداة برمجية جاهز للتشغيل من وصف فكرتك، مع لوحة تحكم وطريقة تشغيل واضحة. ضمن اشتراك اصنعلي.">
 <link rel="canonical" href="https://mahmed123m.github.io/esna3li/service-bot.html">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#0E5C4A">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="اصنعلي">
 <meta property="og:locale" content="ar_EG">
-<meta property="og:title" content="إنشاء بوت تليجرام من وصف فكرتك — اصنعلي">
-<meta property="og:description" content="بوت تليجرام جاهز للتشغيل من وصف فكرتك، مع لوحة تحكم وطريقة تشغيل واضحة. ضمن اشتراك اصنعلي.">
+<meta property="og:title" content="برمجة أداة من وصف فكرتك — اصنعلي">
+<meta property="og:description" content="أداة برمجية جاهز للتشغيل من وصف فكرتك، مع لوحة تحكم وطريقة تشغيل واضحة. ضمن اشتراك اصنعلي.">
 <meta property="og:url" content="https://mahmed123m.github.io/esna3li/service-bot.html">
-<meta property="og:image" content="https://mahmed123m.github.io/esna3li/og.png">
+<meta property="og:image" content="https://mahmed123m.github.io/esna3li/og.png?v=3">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -75,6 +76,7 @@ ul{margin:0;padding:0;list-style:none}
 .logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;letter-spacing:-.02em}
 .logo-mark{width:34px;height:34px;border-radius:11px;background:linear-gradient(160deg,var(--brand) 0%,var(--brand-2) 100%);display:grid;place-items:center;box-shadow:0 6px 14px -6px rgba(14,92,74,.6)}
 .logo-mark svg{width:19px;height:19px}
+.logo-mark img{width:21px;height:21px;display:block}
 .nav{display:none;gap:26px;font-size:15px;color:var(--ink-2)}
 .nav a{position:relative;padding:4px 0}
 .nav a:hover{color:var(--brand)}
@@ -483,8 +485,8 @@ html[data-theme="dark"] .theme-btn .moon{display:block}
  "@graph": [
   {
    "@type": "Service",
-   "name": "بوت تليجرام",
-   "serviceType": "بوت تليجرام",
+   "name": "أداة برمجية",
+   "serviceType": "أداة برمجية",
    "provider": {
     "@type": "Organization",
     "name": "اصنعلي",
@@ -495,7 +497,7 @@ html[data-theme="dark"] .theme-btn .moon{display:block}
     "name": "Egypt"
    },
    "url": "https://mahmed123m.github.io/esna3li/service-bot.html",
-   "description": "بوت تليجرام جاهز للتشغيل من وصف فكرتك، مع لوحة تحكم وطريقة تشغيل واضحة. ضمن اشتراك اصنعلي."
+   "description": "أداة برمجية جاهز للتشغيل من وصف فكرتك، مع لوحة تحكم وطريقة تشغيل واضحة. ضمن اشتراك اصنعلي."
   },
   {
    "@type": "FAQPage",
@@ -538,7 +540,7 @@ html[data-theme="dark"] .theme-btn .moon{display:block}
     {
      "@type": "ListItem",
      "position": 2,
-     "name": "بوت تليجرام",
+     "name": "أداة برمجية",
      "item": "https://mahmed123m.github.io/esna3li/service-bot.html"
     }
    ]
@@ -552,7 +554,7 @@ html[data-theme="dark"] .theme-btn .moon{display:block}
 <header class="site-header" id="hdr">
   <div class="wrap hdr">
     <a class="logo" href="index.html" aria-label="اصنعلي — الصفحة الرئيسية">
-      <span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7-4-4-7 7v4h4z"/><path d="M4 21h6"/></svg></span>
+      <span class="logo-mark"><img src="./assets/img/logo-mark.png" alt="" width="19" height="19" style="display:block"></span>
       <span class="logo-word">اصنعلي</span>
     </a>
     <nav class="nav" aria-label="التنقل الرئيسي">
@@ -580,8 +582,8 @@ html[data-theme="dark"] .theme-btn .moon{display:block}
     <div class="wrap hero-grid">
       <div>
         <span class="eyebrow"><span class="dot"></span>خدمة</span>
-        <h1 style="font-size:clamp(27px,5.6vw,44px)">إنشاء بوت تليجرام من وصف فكرتك</h1>
-        <p class="hero-sub">لو عندك فكرة بوت تليجرام، اكتب وصفها وإحنا نجهّز لك البوت شغال، مع خطوات التشغيل وطريقة التحكم في الإعدادات.</p>
+        <h1 style="font-size:clamp(27px,5.6vw,44px)">برمجة أداة من وصف فكرتك</h1>
+        <p class="hero-sub">لو عندك فكرة أداة برمجية، اكتب وصفها وإحنا نجهّز لك البوت شغال، مع خطوات التشغيل وطريقة التحكم في الإعدادات.</p>
         <div class="hero-cta"><a class="btn btn-primary" href="subscribe.html">اشترك واطلب الخدمة</a><a class="btn btn-ghost" href="pricing.html">شوف الأسعار</a></div>
       </div>
       <div class="hero-art" aria-hidden="true"><div class="art-stack">
@@ -619,7 +621,7 @@ html[data-theme="dark"] .theme-btn .moon{display:block}
 
   <section>
     <div class="wrap">
-      <div class="sec-head reveal"><span class="sec-label">أسئلة شائعة</span><h2>أسئلة عن بوت تليجرام</h2></div>
+      <div class="sec-head reveal"><span class="sec-label">أسئلة شائعة</span><h2>أسئلة عن أداة برمجية</h2></div>
       <div class="faq"><details class="q reveal"><summary>محتاج أعرف برمجة؟<span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><div class="a">لا، بتستلم خطوات التشغيل مكتوبة وواضحة.</div></details><details class="q reveal"><summary>أقدر أطلب تعديل بعد التسليم؟<span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><div class="a">التعديلات في نطاق الطلب الأصلي ممكنة، كلّمنا على واتساب.</div></details><details class="q reveal"><summary>البوت بيشتغل 24 ساعة؟<span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><div class="a">البوت بيشتغل طول ما هو مستضاف، وطريقة الاستضافة بتتوضح في التسليم.</div></details></div>
     </div>
   </section>
@@ -631,12 +633,12 @@ html[data-theme="dark"] .theme-btn .moon{display:block}
   <div class="wrap">
     <div class="f-grid">
       <div class="f-brand">
-        <a class="logo" href="index.html"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7-4-4-7 7v4h4z"/><path d="M4 21h6"/></svg></span><span class="logo-word">اصنعلي</span></a>
-        <p>منصة خدمات بالاشتراك: تلخيص، أبحاث، كتابة كتب وقصص، بوتات ومواقع.</p>
+        <a class="logo" href="index.html"><span class="logo-mark"><img src="./assets/img/logo-mark.png" alt="" width="19" height="19" style="display:block"></span><span class="logo-word">اصنعلي</span></a>
+        <p>منصة خدمات بالاشتراك: تلخيص، أبحاث، كتابة كتب وقصص، برمجة وتصميم.</p>
       </div>
       <div class="f-col"><h4>الخدمات</h4>
         <a href="service-summary.html">تلخيص كتب</a><a href="service-research.html">أبحاث علمية</a><a href="service-book.html">كتابة كتب</a>
-        <a href="service-story.html">كتابة قصص</a><a href="service-bot.html">بوت تليجرام</a><a href="service-website.html">إنشاء مواقع</a>
+        <a href="service-story.html">كتابة قصص</a><a href="service-bot.html">أداة برمجية</a><a href="service-website.html">تصميم صفحة</a>
       </div>
       <div class="f-col"><h4>الموقع</h4><a href="pricing.html">الأسعار</a><a href="blog.html">المدونة</a><a href="sample.html">نماذج التسليم</a><a href="/index.html#faq">أسئلة شائعة</a></div>
       <div class="f-col"><h4>تواصل</h4><a href="https://wa.me/201099768451" dir="ltr">واتساب: 01099768451</a><a href="tel:01099768451" dir="ltr">اتصال: 01099768451</a><a href="privacy.html">سياسة الخصوصية</a><a href="terms.html">شروط الاستخدام</a></div>
@@ -644,6 +646,109 @@ html[data-theme="dark"] .theme-btn .moon{display:block}
     <div class="f-bottom"><span>© 2026 اصنعلي — كل الحقوق محفوظة.</span><span class="pay-pill"><span class="red"></span>الدفع بفودافون كاش</span></div>
   </div>
 </footer>
-<script src="/assets/js/app.js" defer></script>
+<script>
+/* مُختصر — shared helpers */
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+const API = 'https://esna3li.netlify.app/api';
+
+function toast(msg, ms = 3400) {
+  let t = $('#toast');
+  if (!t) { t = document.createElement('div'); t.id = 'toast'; t.className = 'toast'; document.body.appendChild(t); }
+  t.textContent = msg;
+  requestAnimationFrame(() => t.classList.add('show'));
+  clearTimeout(t._h);
+  t._h = setTimeout(() => t.classList.remove('show'), ms);
+}
+
+async function api(path, opts = {}) {
+  const { method = 'GET', body, token } = opts;
+  const headers = {};
+  if (body) headers['Content-Type'] = 'application/json';
+  if (token) headers['Authorization'] = 'Bearer ' + token;
+  const res = await fetch(API + path, { method, headers, body: body ? JSON.stringify(body) : undefined });
+  let data = null;
+  try { data = await res.json(); } catch (e) { data = null; }
+  if (!res.ok) {
+    const msg = (data && data.error) || 'حدث خطأ غير متوقع، جرّب تاني.';
+    const err = new Error(msg); err.status = res.status; throw err;
+  }
+  return data;
+}
+
+const fmtNum = n => new Intl.NumberFormat('en-US').format(Number(n) || 0);
+const fmtDate = d => {
+  if (!d) return '—';
+  const dt = new Date(d);
+  if (isNaN(dt)) return '—';
+  return dt.toLocaleDateString('ar-EG-u-nu-latn', { day: '2-digit', month: 'long', year: 'numeric' });
+};
+const fmtDateTime = d => {
+  if (!d) return '—';
+  const dt = new Date(d);
+  if (isNaN(dt)) return '—';
+  return dt.toLocaleString('ar-EG-u-nu-latn', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+};
+
+function fileToBase64(file) {
+  return new Promise((resolve, reject) => {
+    const fr = new FileReader();
+    fr.onload = () => {
+      const s = String(fr.result || '');
+      resolve(s.slice(s.indexOf(',') + 1));
+    };
+    fr.onerror = () => reject(new Error('تعذّر قراءة الملف.'));
+    fr.readAsDataURL(file);
+  });
+}
+
+async function copyText(txt, okMsg = 'تم النسخ') {
+  try {
+    if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(txt); }
+    else {
+      const ta = document.createElement('textarea'); ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove();
+    }
+    toast(okMsg);
+  } catch (e) { toast('تعذّر النسخ، انسخ الرقم يدويًا.'); }
+}
+
+/* header + nav + reveal */
+document.addEventListener('DOMContentLoaded', () => {
+  const hdr = $('#hdr');
+  if (hdr) {
+    const onScroll = () => hdr.classList.toggle('scrolled', window.scrollY > 8);
+    onScroll(); window.addEventListener('scroll', onScroll, { passive: true });
+  }
+  $$('[data-theme-toggle]').forEach(btn => btn.addEventListener('click', () => {
+    const cur = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    if (cur === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+    else document.documentElement.removeAttribute('data-theme');
+    try { localStorage.setItem('theme', cur); } catch (e) {}
+  }));
+  const burger = $('#burger'), mnav = $('#mnav');
+  if (burger && mnav) {
+    burger.addEventListener('click', () => {
+      const open = mnav.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    $$('a', mnav).forEach(a => a.addEventListener('click', () => mnav.classList.remove('open')));
+  }
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -8% 0px' }) : null;
+  const reveals = $$('.reveal');
+  if (!io) reveals.forEach(el => el.classList.add('in'));
+  else {
+    reveals.forEach(el => {
+      const r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight * 1.1) el.classList.add('in');
+      else io.observe(el);
+    });
+    setTimeout(() => reveals.forEach(el => { if (getComputedStyle(el).opacity === '0') el.classList.add('in'); }), 1500);
+  }
+});
+
+</script>
 </body>
 </html>
