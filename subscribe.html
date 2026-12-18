@@ -2,15 +2,20 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://mahmed123m.github.io/esna3li https://generativelanguage.googleapis.com; font-src 'self' data:; frame-ancestors 'none'; base-uri 'self'; form-action 'self'">
 <script>document.documentElement.classList.add("js");</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>اشترك في اصنعلي — خدمات بالاشتراك ودفع فودافون كاش</title>
-<meta name="description" content="اختار اشتراكك في اصنعلي: 5 أو 20 أو 100 طلب، وادفع بفودافون كاش. أبحاث، تلخيص كتب، كتابة كتب وقصص، بوت تليجرام، ومواقع.">
+<meta name="description" content="اختار اشتراكك في اصنعلي: 5 أو 20 أو 100 طلب، وادفع بفودافون كاش. أبحاث، تلخيص كتب، كتابة كتب وقصص، أداة برمجية، ومواقع.">
 <link rel="canonical" href="https://mukhtasar.netlify.app/subscribe.html">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#0E5C4A">
 <meta name="robots" content="index,follow">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="./assets/img/favicon-512.png" sizes="512x512" type="image/png">
+<link rel="icon" href="./assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="./assets/img/apple-touch-icon.png">
+<link rel="manifest" href="./manifest.webmanifest">
+<meta name="theme-color" content="#0F3D2E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -68,6 +73,7 @@ ul{margin:0;padding:0;list-style:none}
 .logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;letter-spacing:-.02em}
 .logo-mark{width:34px;height:34px;border-radius:11px;background:linear-gradient(160deg,var(--brand) 0%,var(--brand-2) 100%);display:grid;place-items:center;box-shadow:0 6px 14px -6px rgba(14,92,74,.6)}
 .logo-mark svg{width:19px;height:19px}
+.logo-mark img{width:21px;height:21px;display:block}
 .nav{display:none;gap:26px;font-size:15px;color:var(--ink-2)}
 .nav a{position:relative;padding:4px 0}
 .nav a:hover{color:var(--brand)}
@@ -475,7 +481,7 @@ html[data-theme="dark"] .theme-btn .moon{display:block}
 <header class="site-header" id="hdr">
   <div class="wrap hdr">
     <a class="logo" href="./index.html" aria-label="اصنعلي — الصفحة الرئيسية">
-      <span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15.5H6.5A2.5 2.5 0 0 0 4 21V5.5Z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H19"/></svg></span>
+      <span class="logo-mark"><img src="./assets/img/logo-mark.png" alt="" width="19" height="19" style="display:block"></span>
       <span class="logo-word">اصنعلي</span>
     </a>
     <div class="hdr-actions">
@@ -593,13 +599,9 @@ html[data-theme="dark"] .theme-btn .moon{display:block}
     <div class="success">
       <div class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></div>
       <h2 style="font-size:22px">تم تسجيل طلب الاشتراك</h2>
-      <p class="muted" style="margin-top:8px">طلبك حالته «بانتظار تأكيد الدفع». هنراجع التحويل ونفعّل الاشتراك، وهيوصلك كود الدخول على واتساب.</p>
-      <div class="code-box">
-        <div class="lbl">كود الدخول بتاعك — احفظه</div>
-        <div class="val num" id="codeOut">—</div>
-        <button class="copy-btn" id="copyCode" type="button" style="margin-top:10px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg>نسخ الكود</button>
-      </div>
-      <div class="note" style="text-align:right">بكود الدخول ده ورقم واتساب اللي سجلته، تقدر تدخل «اشتراكاتي» في أي وقت وتشوف رصيدك وتبعت طلباتك.</div>
+      <p class="muted" style="margin-top:8px">طلبك حالته «بانتظار تأكيد الدفع». هنراجع التحويل ونفعّل الاشتراك، وهيوصلك إشعار في حسابك.</p>
+      <a class="btn btn-primary btn-block" href="/api/auth/google/start?next=account" style="margin-top:16px">ادخل بحساب جوجل لمتابعة طلبك</a>
+      <div class="note" style="text-align:right;margin-top:14px">بحساب جوجل بتشوف اشتراكك ورصيد طلباتك وكل محادثاتك في أي وقت.</div>
       <div class="hero-cta" style="justify-content:center;margin-top:20px">
         <a class="btn btn-primary" href="./account.html">ادخل اشتراكاتي</a>
         <a class="btn btn-ghost" href="./index.html">الصفحة الرئيسية</a>
@@ -616,7 +618,242 @@ html[data-theme="dark"] .theme-btn .moon{display:block}
     </div>
   </div>
 </footer>
-<script src="./assets/js/app.js" defer></script>
-<script src="./assets/js/subscribe.js" defer></script>
+<script>
+/* مُختصر — shared helpers */
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+const API = 'https://esna3li.netlify.app/api';
+
+function toast(msg, ms = 3400) {
+  let t = $('#toast');
+  if (!t) { t = document.createElement('div'); t.id = 'toast'; t.className = 'toast'; document.body.appendChild(t); }
+  t.textContent = msg;
+  requestAnimationFrame(() => t.classList.add('show'));
+  clearTimeout(t._h);
+  t._h = setTimeout(() => t.classList.remove('show'), ms);
+}
+
+async function api(path, opts = {}) {
+  const { method = 'GET', body, token } = opts;
+  const headers = {};
+  if (body) headers['Content-Type'] = 'application/json';
+  if (token) headers['Authorization'] = 'Bearer ' + token;
+  const res = await fetch(API + path, { method, headers, body: body ? JSON.stringify(body) : undefined });
+  let data = null;
+  try { data = await res.json(); } catch (e) { data = null; }
+  if (!res.ok) {
+    const msg = (data && data.error) || 'حدث خطأ غير متوقع، جرّب تاني.';
+    const err = new Error(msg); err.status = res.status; throw err;
+  }
+  return data;
+}
+
+const fmtNum = n => new Intl.NumberFormat('en-US').format(Number(n) || 0);
+const fmtDate = d => {
+  if (!d) return '—';
+  const dt = new Date(d);
+  if (isNaN(dt)) return '—';
+  return dt.toLocaleDateString('ar-EG-u-nu-latn', { day: '2-digit', month: 'long', year: 'numeric' });
+};
+const fmtDateTime = d => {
+  if (!d) return '—';
+  const dt = new Date(d);
+  if (isNaN(dt)) return '—';
+  return dt.toLocaleString('ar-EG-u-nu-latn', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+};
+
+function fileToBase64(file) {
+  return new Promise((resolve, reject) => {
+    const fr = new FileReader();
+    fr.onload = () => {
+      const s = String(fr.result || '');
+      resolve(s.slice(s.indexOf(',') + 1));
+    };
+    fr.onerror = () => reject(new Error('تعذّر قراءة الملف.'));
+    fr.readAsDataURL(file);
+  });
+}
+
+async function copyText(txt, okMsg = 'تم النسخ') {
+  try {
+    if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(txt); }
+    else {
+      const ta = document.createElement('textarea'); ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove();
+    }
+    toast(okMsg);
+  } catch (e) { toast('تعذّر النسخ، انسخ الرقم يدويًا.'); }
+}
+
+/* header + nav + reveal */
+document.addEventListener('DOMContentLoaded', () => {
+  const hdr = $('#hdr');
+  if (hdr) {
+    const onScroll = () => hdr.classList.toggle('scrolled', window.scrollY > 8);
+    onScroll(); window.addEventListener('scroll', onScroll, { passive: true });
+  }
+  $$('[data-theme-toggle]').forEach(btn => btn.addEventListener('click', () => {
+    const cur = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    if (cur === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+    else document.documentElement.removeAttribute('data-theme');
+    try { localStorage.setItem('theme', cur); } catch (e) {}
+  }));
+  const burger = $('#burger'), mnav = $('#mnav');
+  if (burger && mnav) {
+    burger.addEventListener('click', () => {
+      const open = mnav.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    $$('a', mnav).forEach(a => a.addEventListener('click', () => mnav.classList.remove('open')));
+  }
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -8% 0px' }) : null;
+  const reveals = $$('.reveal');
+  if (!io) reveals.forEach(el => el.classList.add('in'));
+  else {
+    reveals.forEach(el => {
+      const r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight * 1.1) el.classList.add('in');
+      else io.observe(el);
+    });
+    setTimeout(() => reveals.forEach(el => { if (getComputedStyle(el).opacity === '0') el.classList.add('in'); }), 1500);
+  }
+});
+
+</script>
+<script>
+/* subscribe flow */
+let CFG = null;
+let order = null; // {subId, code, plan}
+
+const PLAN_FALLBACK = {
+  monthly: { id: 'monthly', name: 'شهري', price: 300, count: 5, days: 30 },
+  quarter: { id: 'quarter', name: '3 شهور', price: 700, count: 12, days: 90 },
+  half: { id: 'half', name: '6 شهور', price: 1100, count: 25, days: 180 },
+  yearly: { id: 'yearly', name: 'سنة', price: 1900, count: 60, days: 365 }
+};
+
+function show(id) {
+  ['step1', 'step2', 'step3', 'done'].forEach(s => { const el = document.getElementById(s); if (el) el.style.display = s === id ? 'block' : 'none'; });
+  const map = { step1: 1, step2: 2, step3: 3, done: 3 };
+  const cur = map[id];
+  [1, 2, 3].forEach(n => {
+    const sb = document.getElementById('sb' + n);
+    if (!sb) return;
+    sb.classList.toggle('active', n === cur);
+    sb.classList.toggle('done', n < cur);
+  });
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function planOf(id) {
+  if (CFG && CFG.plans) { const p = CFG.plans.find(p => p.id === id); if (p) return p; }
+  return PLAN_FALLBACK[id] || PLAN_FALLBACK.quarter;
+}
+
+function renderPicker() {
+  const picker = document.getElementById('planPicker');
+  if (!picker || !CFG || !CFG.plans) return;
+  const sel = (picker.querySelector('input:checked') || {}).value || 'quarter';
+  picker.innerHTML = CFG.plans.map((p, i) => `
+    <label class="pick-card"><input type="radio" name="plan" value="${p.id}" ${p.id === sel ? 'checked' : ''}>
+      <span class="pick-inner">
+        <span><span class="pn">${p.name}${p.badge ? ` <span class="status active" style="margin-inline-start:6px">${p.badge}</span>` : ''}</span>
+        <span class="pd">${p.count} ملخص · ${p.days} يوم</span></span>
+        <span class="pp num">${fmtNum(p.price)} <small>ج.م</small></span>
+      </span>
+    </label>`).join('');
+}
+
+async function loadConfig() {
+  try { CFG = await api('/config'); } catch (e) { CFG = null; }
+  renderPicker();
+  const w = document.getElementById('walletVal');
+  const note = document.getElementById('walletNote');
+  if (CFG && CFG.wallet) { w.textContent = CFG.wallet; note.style.display = 'none'; }
+  else { w.textContent = '—'; note.style.display = 'block'; }
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  const params = new URLSearchParams(location.search);
+  const pre = params.get('plan');
+  if (pre) {
+    const r = document.querySelector(`input[name="plan"][value="${pre}"]`);
+    if (r) r.checked = true;
+  }
+  loadConfig();
+
+  document.getElementById('btnTo2').addEventListener('click', () => show('step2'));
+  document.getElementById('back1').addEventListener('click', () => show('step1'));
+  document.getElementById('back2').addEventListener('click', () => show('step2'));
+
+  document.getElementById('form2').addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    const err = document.getElementById('err2');
+    err.classList.remove('show');
+    const name = document.getElementById('name').value.trim();
+    const phone = document.getElementById('phone').value.replace(/[^\d+]/g, '');
+    const email = document.getElementById('email').value.trim();
+    const notes = document.getElementById('notes').value.trim();
+    const planId = (document.querySelector('input[name="plan"]:checked') || {}).value || 'quarter';
+    if (name.length < 3) { err.textContent = 'اكتب اسمك بشكل صحيح.'; err.classList.add('show'); return; }
+    if (!/^01\d{9}$/.test(phone.replace(/^\+?20/, '0'))) { err.textContent = 'اكتب رقم واتساب مصري صحيح، مثال: 01012345678'; err.classList.add('show'); return; }
+    const btn = document.getElementById('btnTo3');
+    btn.disabled = true; btn.textContent = 'جاري التسجيل…';
+    try {
+      const res = await api('/subscribe', { method: 'POST', body: { planId, name, phone, email, notes } });
+      order = { subId: res.subId, subToken: res.subToken || '', code: res.code, plan: res.plan };
+      document.getElementById('payPlan').textContent = res.plan.name;
+      document.getElementById('payCount').textContent = res.plan.count + ' ملخص';
+      document.getElementById('payAmount').textContent = fmtNum(res.plan.price) + ' ج.م';
+      show('step3');
+    } catch (e) {
+      err.textContent = e.message; err.classList.add('show');
+    } finally {
+      btn.disabled = false; btn.textContent = 'التالي: الدفع';
+    }
+  });
+
+  const shot = document.getElementById('shot');
+  shot.addEventListener('change', () => {
+    const f = shot.files && shot.files[0];
+    const chip = document.getElementById('shotName');
+    if (!f) { chip.style.display = 'none'; return; }
+    if (f.size > 4 * 1024 * 1024) { toast('الصورة أكبر من 4 ميجا، اختار صورة أصغر.'); shot.value = ''; chip.style.display = 'none'; return; }
+    chip.textContent = 'تم اختيار: ' + f.name;
+    chip.style.display = 'inline-flex';
+  });
+
+  document.getElementById('form3').addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    const err = document.getElementById('err3');
+    err.classList.remove('show');
+    const ref = document.getElementById('ref').value.trim();
+    const f = shot.files && shot.files[0];
+    if (!ref && !f) { err.textContent = 'اكتب رقم عملية التحويل أو ارفع صورة التحويل.'; err.classList.add('show'); return; }
+    const btn = document.getElementById('btnConfirm');
+    btn.disabled = true; btn.textContent = 'جاري التأكيد…';
+    try {
+      let screenshot = null;
+      if (f) screenshot = await fileToBase64(f);
+      await api('/payment', { method: 'POST', body: { subId: order.subId, subToken: order.subToken, ref, screenshot } });
+      show('done');
+      try { localStorage.setItem('mk_pending_phone', document.getElementById('phone').value.trim()); } catch (e) {}
+    } catch (e) {
+      err.textContent = e.message; err.classList.add('show');
+    } finally {
+      btn.disabled = false; btn.textContent = 'تأكيد الطلب';
+    }
+  });
+
+  document.getElementById('copyWallet').addEventListener('click', () => {
+    const v = document.getElementById('walletVal').textContent.trim();
+    if (v && v !== '—') copyText(v, 'تم نسخ رقم المحفظة');
+    else toast('رقم المحفظة لم يُضف بعد.');
+  });
+});
+
+</script>
 </body>
 </html>
