@@ -478,7 +478,7 @@ html[data-theme="dark"] .theme-btn .moon{display:block}
 <header class="site-header" id="hdr">
   <div class="wrap hdr">
     <a class="logo" href="index.html" aria-label="اصنعلي — الصفحة الرئيسية">
-      <span class="logo-mark"><img src="./assets/img/logo-mark.png" alt="" width="19" height="19" style="display:block"></span>
+      <span class="logo-mark"><img src="logo-mark.png" alt="" width="19" height="19" style="display:block"></span>
       <span class="logo-word">اصنعلي</span>
     </a>
     <div class="hdr-actions">
@@ -729,8 +729,7 @@ function renderSub() {
   const sub = currentSub();
   const st = sub ? (SUB_STATUS[sub.status] || { t: sub.status, c: 'off' }) : { t: 'لا يوجد اشتراك', c: 'off' };
   document.getElementById('stStatus').innerHTML = '<span class="status ' + st.c + '">' + st.t + '</span>';
-  const left = sub ? Math.max(0, sub.count - sub.used) : 0;
-  document.getElementById('stLeft').textContent = fmtNum(left);
+  document.getElementById('stLeft').textContent = sub && sub.status === 'active' ? 'غير محدود' : '0';
   document.getElementById('stTotal').textContent = sub ? 'من ' + fmtNum(sub.count) : '';
   document.getElementById('stExpiry').textContent = sub && sub.expiresAt ? fmtDate(sub.expiresAt) : '—';
   document.getElementById('subPlan').textContent = sub ? sub.planName : '—';
