@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /account.html
+
+Sitemap: https://mahmed123m.github.io/esna3li/sitemap.xml
