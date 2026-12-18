@@ -11,9 +11,9 @@
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#0E5C4A">
 <meta name="robots" content="index,follow">
-<link rel="icon" href="./assets/img/favicon-512.png" sizes="512x512" type="image/png">
-<link rel="icon" href="./assets/img/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="./assets/img/apple-touch-icon.png">
+<link rel="icon" href="favicon-512.png" sizes="512x512" type="image/png">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="./manifest.webmanifest">
 <meta name="theme-color" content="#0F3D2E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -481,7 +481,7 @@ html[data-theme="dark"] .theme-btn .moon{display:block}
 <header class="site-header" id="hdr">
   <div class="wrap hdr">
     <a class="logo" href="./index.html" aria-label="اصنعلي — الصفحة الرئيسية">
-      <span class="logo-mark"><img src="./assets/img/logo-mark.png" alt="" width="19" height="19" style="display:block"></span>
+      <span class="logo-mark"><img src="logo-mark.png" alt="" width="19" height="19" style="display:block"></span>
       <span class="logo-word">اصنعلي</span>
     </a>
     <div class="hdr-actions">
@@ -552,7 +552,7 @@ html[data-theme="dark"] .theme-btn .moon{display:block}
     <h2 style="font-size:19px;margin-bottom:14px">الدفع بفودافون كاش</h2>
     <div class="pay-box">
       <div class="pay-line"><span>الاشتراك</span><b id="payPlan">—</b></div>
-      <div class="pay-line"><span>عدد الطلبات</span><b id="payCount">—</b></div>
+      <div class="pay-line"><span>مدة الاشتراك</span><b id="payCount">—</b></div>
       <div class="pay-line"><span>المبلغ المطلوب</span><b id="payAmount">—</b></div>
       <div class="wallet">
         <div>
@@ -760,7 +760,7 @@ function renderPicker() {
     <label class="pick-card"><input type="radio" name="plan" value="${p.id}" ${p.id === sel ? 'checked' : ''}>
       <span class="pick-inner">
         <span><span class="pn">${p.name}${p.badge ? ` <span class="status active" style="margin-inline-start:6px">${p.badge}</span>` : ''}</span>
-        <span class="pd">${p.count} ملخص · ${p.days} يوم</span></span>
+        <span class="pd">طلبات غير محدودة · ${p.days} يوم</span></span>
         <span class="pp num">${fmtNum(p.price)} <small>ج.م</small></span>
       </span>
     </label>`).join('');
